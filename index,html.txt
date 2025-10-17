@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-commerce Registered users</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #bdbdbd;
+      color: #18232a;
+    }
+
+    header {
+      background: linear-gradient(135deg, #ff6f61, #ff9a44);
+      color: Blue;
+      text-align: center;
+      padding: 25px 0;
+      border-bottom-left-radius: 30px;
+      border-bottom-right-radius: 30px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      letter-spacing: 1px;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      background: #ffffff;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: 0.3s ease;
+    }
+
+    .container:hover {
+      transform: scale(1.01);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    thead {
+      background: #eef2ff;
+      color: #333;
+    }
+
+    th, td {
+      padding: 15px 20px;
+      text-align: left;
+    }
+
+    th {
+      font-weight: 600;
+      font-size: 1rem;
+      border-bottom: 2px solid #ddd;
+    }
+
+    td {
+      border-bottom: 1px solid #eee;
+    }
+
+    tr:hover {
+      background-color: #f7f9fc;
+      transition: 0.3s ease;
+    }
+
+    .role {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.85rem;
+    }
+
+    .role-admin {
+      background-color: #ffe4b2;
+      color: #d35400;
+    }
+
+    .role-user {
+      background-color: #eafbee;
+      color: #1b5e20;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      padding: 15px;
+      font-size: 0.9rem;
+      color: #555;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        width: 95%;
+      }
+      table {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>E-commerce Registered users!</h1></h1>
+    
+  </header>
+
+  <div class="container">
+    <table>
+      <thead>
+        <tr>
+          <th>Roll No</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Role</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+	  <tr>
+          <td>3022</td>
+          <td>durga</td>
+          <td>durga@gmail.com</td>
+          <td><span class="role role-admin">Admin</span></td>
+          <td>Active</td>
+        </tr>
+        <tr>
+          <td>3011</td>
+          <td>kumar</td>
+          <td>kumar@gmail.com</td>
+          <td><span class="role role-user">User</span></td>
+          <td>Active</td>
+        </tr>
+        <tr>
+          <td>3039</td>
+          <td>Manoj</td>
+          <td>manoj@gmail.com</td>
+          <td><span class="role role-user">User</span></td>
+          <td>Active</td>
+        </tr>
+        <tr>
+          <td>3051</td>
+          <td>shoaib</td>
+          <td>shoaib@gmail.com</td>
+          <td><span class="role role-user">User</span></td>
+          <td>Active</td>
+        </tr>
+        <tr>
+          <td>3026</td>
+          <td>Sanjay</td>
+          <td>sanjay@gmail.com</td>
+          <td><span class="role role-user">user</span></td>
+          <td>Active</td>
+        </tr>
+        </tbody>
+    </table>
+  </div>
+
+  <footer>
+    <p>© 2025 User Management Dashboard | Created for academic project</p>
+  </footer>
+</body>
+</html>
